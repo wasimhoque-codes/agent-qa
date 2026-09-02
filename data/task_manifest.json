@@ -1,0 +1,864 @@
+{
+  "benchmark_commit": "4257f44b0ff1181dedaedee6a447e133219fcebf",
+  "benchmark_name": "QuixBugs",
+  "benchmark_root_hint": "/Users/wasimhoque/Documents/projects/project alpha/data/QuixBugs",
+  "benchmark_tests_validated": true,
+  "dependency_lock_hash": "9df86b2c60e56fd6c093eebee9e9a1680f658df709a78ef94281fb54f4229313",
+  "eligibility_implementation_hash": "214c895e8574f9e87cf963e2c4a7fd5dd8a1b0e32f51abdd9273cc65dd451d74",
+  "eligibility_rules_version": "1.0.0",
+  "exclusions": [
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "breadth_first_search_test"
+    },
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "depth_first_search_test"
+    },
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "detect_cycle_test"
+    },
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "minimum_spanning_tree_test"
+    },
+    {
+      "reasons": [
+        "mechanical support module; not a benchmark program"
+      ],
+      "task_id": "node"
+    },
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "reverse_linked_list_test"
+    },
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "shortest_path_length_test"
+    },
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "shortest_path_lengths_test"
+    },
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "shortest_paths_test"
+    },
+    {
+      "reasons": [
+        "mechanical non-program Python file"
+      ],
+      "task_id": "topological_ordering_test"
+    }
+  ],
+  "manifest_hash": "25526fe1f0dd1fab411c7276667bee183d1cb48357d91987a1b35042377e5032",
+  "preparation_command": "agentqa-lite prepare",
+  "preparation_timeout_seconds": 12.0,
+  "prepared_at": "2026-08-12T16:54:15.765927+00:00",
+  "python_version": "3.11.14",
+  "repository_url": "https://github.com/jkoppel/QuixBugs",
+  "schema_version": "1.0",
+  "tasks": [
+    {
+      "benchmark_test_path": "python_testcases/test_bitcount.py",
+      "buggy_path": "python_programs/bitcount.py",
+      "buggy_sha256": "585fc5e7140a87d698574ad74acfd4cf5de4e03e460dea7e87725e2694b60b8c",
+      "corrected_path": "correct_python_programs/bitcount.py",
+      "corrected_sha256": "debc7dc00e3084e106c388d31e90087b3b86845aa5bae1b848d6bac97ec872b4",
+      "function_name": "bitcount",
+      "specification": "Bitcount\nbitcount\n\n\nInput:\n    n: a nonnegative int\n\nOutput:\n    The number of 1-bits in the binary encoding of n\n\nExamples:\n    >>> bitcount(127)\n    7\n    >>> bitcount(128)\n    1",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "bitcount",
+      "test_sha256": "24cdf73b1e1f6b9e947493e1714c0f9dbfac868589fb5ea4c7dd9fc5bbd44c95",
+      "validation": {
+        "buggy_outcome": "timeout",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 12.241854667197913
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_breadth_first_search.py",
+      "buggy_path": "python_programs/breadth_first_search.py",
+      "buggy_sha256": "24e7a1ad2916acaa1759c388cccce1b9ce812cb27997e36fe8287082b29d0873",
+      "corrected_path": "correct_python_programs/breadth_first_search.py",
+      "corrected_sha256": "2806667b01d63e133e3aaac74f37059de2e45e630679f76833f15218f2d36af1",
+      "function_name": "breadth_first_search",
+      "specification": "Breadth-First Search\n\n\nInput:\n    startnode: A digraph node\n    goalnode: A digraph node\n\nOutput:\n    Whether goalnode is reachable from startnode",
+      "support_paths": [
+        "python_programs/node.py"
+      ],
+      "support_sha256": {
+        "python_programs/node.py": "ab9ec47e6e9b10911d86861a43b4c8426f4ec3ff188e4d10ef26d85644eee939"
+      },
+      "task_id": "breadth_first_search",
+      "test_sha256": "e20b957060c2a39fd2dfd40399e3ed5080f4a98f86f8360edebf81da98454024",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.34056820906698704
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_bucketsort.py",
+      "buggy_path": "python_programs/bucketsort.py",
+      "buggy_sha256": "1cc4197c2ee524ec8dd3a45c0e943acf31fa429cb8b179195334f51ff939b9fd",
+      "corrected_path": "correct_python_programs/bucketsort.py",
+      "corrected_sha256": "a83473634c9a9bf43d589e183201ae9d00006b028c2eec403a1e74abe1927ab9",
+      "function_name": "bucketsort",
+      "specification": "Bucket Sort\n\n\nInput:\n    arr: A list of small ints\n    k: Upper bound of the size of the ints in arr (not inclusive)\n\nPrecondition:\n    all(isinstance(x, int) and 0 <= x < k for x in arr)\n\nOutput:\n    The elements of arr in sorted order",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "bucketsort",
+      "test_sha256": "b5f3915b983f869cd87935c4b82246695aedc03400fe44114f7352dc02a6e65e",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.28672912530601025
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_depth_first_search.py",
+      "buggy_path": "python_programs/depth_first_search.py",
+      "buggy_sha256": "9d603dfef6b5b2697c6017428aea5c56b5728edfe4aabf4028927b75224b2c0e",
+      "corrected_path": "correct_python_programs/depth_first_search.py",
+      "corrected_sha256": "6564fa8ca6ac8cbab75ca4bbdd26e887303d1e72565a5e42e64576414f96e216",
+      "function_name": "depth_first_search",
+      "specification": "Depth-first Search\n\n\nInput:\n    startnode: A digraph node\n    goalnode: A digraph node\n\nOutput:\n    Whether goalnode is reachable from startnode",
+      "support_paths": [
+        "python_programs/node.py"
+      ],
+      "support_sha256": {
+        "python_programs/node.py": "ab9ec47e6e9b10911d86861a43b4c8426f4ec3ff188e4d10ef26d85644eee939"
+      },
+      "task_id": "depth_first_search",
+      "test_sha256": "9c5d8af061cd9b84df545aa1208f7aab8165ab314f7be395ad1d034e028fbc01",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.29791579209268093
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_detect_cycle.py",
+      "buggy_path": "python_programs/detect_cycle.py",
+      "buggy_sha256": "0f3f0f1a5160f1fca66f164de1a73d884bb83d45fea702c46512bcac520bc1ba",
+      "corrected_path": "correct_python_programs/detect_cycle.py",
+      "corrected_sha256": "f654c3c36fc62062bcdf28aed9de2c016699a3ee9211574a795fce83764536ab",
+      "function_name": "detect_cycle",
+      "specification": "Linked List Cycle Detection\ntortoise-hare\n\nImplements the tortoise-and-hare method of cycle detection.\n\nInput:\n    node: The head node of a linked list\n\nOutput:\n    Whether the linked list is cyclic",
+      "support_paths": [
+        "python_programs/node.py"
+      ],
+      "support_sha256": {
+        "python_programs/node.py": "ab9ec47e6e9b10911d86861a43b4c8426f4ec3ff188e4d10ef26d85644eee939"
+      },
+      "task_id": "detect_cycle",
+      "test_sha256": "d83aebf17b6d31c810a0935ea148093efb6065576960878c830b59f0007f58d2",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.2894418342038989
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_find_first_in_sorted.py",
+      "buggy_path": "python_programs/find_first_in_sorted.py",
+      "buggy_sha256": "59bdf7033f9b0f0f63aed032d18e89f30e333eee8689354b666d12ef4d7e3fda",
+      "corrected_path": "correct_python_programs/find_first_in_sorted.py",
+      "corrected_sha256": "815d382f87c7ccc215305b5c28429c96cd605755d44f466bae3448be298bc17d",
+      "function_name": "find_first_in_sorted",
+      "specification": "Fancy Binary Search\nfancy-binsearch\n\n\nInput:\n    arr: A sorted list of ints\n    x: A value to find\n\nOutput:\n    The lowest index i such that arr[i] == x, or -1 if x not in arr\n\nExample:\n    >>> find_first_in_sorted([3, 4, 5, 5, 5, 5, 6], 5)\n    2",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "find_first_in_sorted",
+      "test_sha256": "006fc9b2b1c5192f710aeae78ea3aba935b5eaa62ba98df5f51ec0e7274b7301",
+      "validation": {
+        "buggy_outcome": "timeout",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 12.155696082860231
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_find_in_sorted.py",
+      "buggy_path": "python_programs/find_in_sorted.py",
+      "buggy_sha256": "b640b4bcb1b2c0f7875de8f13df191f4e61ddf7e6fbdcfc42d477ec60885d3c7",
+      "corrected_path": "correct_python_programs/find_in_sorted.py",
+      "corrected_sha256": "cce13769543e2972d66ea61c9d1f1751836c719abf336be8f50f2702d19477ea",
+      "function_name": "find_in_sorted",
+      "specification": "Binary Search\n\nInput:\n    arr: A sorted list of ints\n    x: A value to find\n\nOutput:\n    An index i such that arr[i] == x, or -1 if x not in arr\n\nExample:\n    >>> find_in_sorted([3, 4, 5, 5, 5, 5, 6], 5)\n    3",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "find_in_sorted",
+      "test_sha256": "a943c5c1df1e87360308b23341a651da9cfb31b1f1e2954cdca75c2cf4b6ba54",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.38692887499928474
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_flatten.py",
+      "buggy_path": "python_programs/flatten.py",
+      "buggy_sha256": "5023275fe603f1ebade0027073c3d116274d405069ea350076f220f10ff451e2",
+      "corrected_path": "correct_python_programs/flatten.py",
+      "corrected_sha256": "9a81d65b8147aa84be75b3345b1ce25d2577335d955e963e10bbef19f986618d",
+      "function_name": "flatten",
+      "specification": "Flatten\n\nFlattens a nested list data structure into a single list.\n\n\nInput:\n    arr: A list\n\nPrecondition:\n    The input has no list containment cycles\n\nOutput:\n    A generator for the input's non-list objects\n\nExample:\n    >>> list(flatten([[1, [], [2, 3]], [[4]], 5]))\n    [1, 2, 3, 4, 5]",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "flatten",
+      "test_sha256": "8751773222d9310f75ef92e2111298a12e24389cb03aa62b905bcd6ae55f8ee5",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3213011254556477
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_gcd.py",
+      "buggy_path": "python_programs/gcd.py",
+      "buggy_sha256": "d68e155c2af40d787f617f03c596005edabee3d9e33626b9185d83650895636f",
+      "corrected_path": "correct_python_programs/gcd.py",
+      "corrected_sha256": "68ed345fa14c13fa0d3b70ebfd3ab3e30ca937a52fd4a7f139630177ca005d9b",
+      "function_name": "gcd",
+      "specification": "Input:\n    a: A nonnegative int\n    b: A nonnegative int\n\n\nGreatest Common Divisor\n\nPrecondition:\n    isinstance(a, int) and isinstance(b, int)\n\nOutput:\n    The greatest int that divides evenly into a and b\n\nExample:\n    >>> gcd(35, 21)\n    7",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "gcd",
+      "test_sha256": "1e0f36211d258a295ec11359495202ff8491736ffe3a9b56336c1a633a1af589",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.32487608306109905
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_get_factors.py",
+      "buggy_path": "python_programs/get_factors.py",
+      "buggy_sha256": "7eff7ef2adbb266142cf20e8fa64b05b16ec7e1536a20fa10f036091b1d3290d",
+      "corrected_path": "correct_python_programs/get_factors.py",
+      "corrected_sha256": "a2cd419152aa9262e76614bd7fc4834329cb72263c9b9e91afa4037570c2f99f",
+      "function_name": "get_factors",
+      "specification": "Prime Factorization\n\n\nFactors an int using naive trial division.\n\nInput:\n    n: An int to factor\n\nOutput:\n    A list of the prime factors of n in sorted order with repetition\n\nPrecondition:\n    n >= 1\n\nExamples:\n    >>> get_factors(1)\n    []\n    >>> get_factors(100)\n    [2, 2, 5, 5]\n    >>> get_factors(101)\n    [101]",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "get_factors",
+      "test_sha256": "158d474cce9c5f8dff5e05749648f5e41f47b709a03e1d09f4d05828f65c16f6",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3008899581618607
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_hanoi.py",
+      "buggy_path": "python_programs/hanoi.py",
+      "buggy_sha256": "edd1ceeb79b556a6d15e3bc21f625c5776b46c10f94a754531d39a6f7e120f9e",
+      "corrected_path": "correct_python_programs/hanoi.py",
+      "corrected_sha256": "1774236aad5689bc5af632d59eab2cb030307b5e376945c64a415dfe2a2c0943",
+      "function_name": "hanoi",
+      "specification": "Towers of Hanoi\nhanoi\n\n\nAn algorithm for solving the Towers of Hanoi puzzle.  Three pegs exist, with a stack of differently-sized\ndisks beginning on one peg, ordered from smallest on top to largest on bottom.  The goal is to move the\nentire stack to a different peg via a series of steps.  Each step must move a single disk from one peg to\nanother. At no point may a disk be placed on top of another smaller disk.\n\nInput:\n    height: The height of the initial stack of disks.\n    start: The numbered peg where the initial stack resides.\n    end: The numbered peg which the stack must be moved onto.\n\nPreconditions:\n    height >= 0\n    start in (1, 2, 3)\n    end in (1, 2, 3)\n\nOutput:\n    An ordered list of pairs (a, b) representing the shortest series of steps (each step moving\n    the top disk from peg a to peg b) that solves the puzzle.",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "hanoi",
+      "test_sha256": "a93f11847b7cc48409035229316cdfd5ee5ca209fb95d2cb9be3aaf419e2fb98",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.29844908276572824
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_is_valid_parenthesization.py",
+      "buggy_path": "python_programs/is_valid_parenthesization.py",
+      "buggy_sha256": "2340cddfce49b055a5a7a70c3341351bf130702512278bafaed5d5b345d0ba60",
+      "corrected_path": "correct_python_programs/is_valid_parenthesization.py",
+      "corrected_sha256": "77d7131ce9cadd9876621835bbf18f8299ee52882a1860593409260e41cbb559",
+      "function_name": "is_valid_parenthesization",
+      "specification": "Nested Parens\nInput:\n    parens: A string of parentheses\n\nPrecondition:\n    all(paren in '()' for paren in parens)\n\nOutput:\n    Whether the parentheses are properly nested\n\nExamples:\n    >>> is_valid_parenthesization('((()()))()')\n    True\n    >>> is_valid_parenthesization(')()(')\n    False",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "is_valid_parenthesization",
+      "test_sha256": "484b2e67707900e6ef0cff1df83ef441d39fcc3f56afdd9180ff1363fc7d1f76",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.33312845788896084
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_kheapsort.py",
+      "buggy_path": "python_programs/kheapsort.py",
+      "buggy_sha256": "0cabf3d462d941ec01f261f2d794d960ab8ba497c42140cedbc3c872f772cea8",
+      "corrected_path": "correct_python_programs/kheapsort.py",
+      "corrected_sha256": "f97bce3d8b0a390c56b826df364c1e2d836b1997a416c3e729b75a61a7640cc7",
+      "function_name": "kheapsort",
+      "specification": "K-Heapsort\nk-heapsort\n\nSorts an almost-sorted array, wherein every element is no more than k units from its sorted position, in O(n log k) time.\n\nInput:\n    arr: A list of ints\n    k: an int indicating the maximum displacement of an element in arr from its final sorted location\n\nPreconditions:\n    The elements of arr are unique.\n    Each element in arr is at most k places from its sorted position.\n\nOutput:\n    A generator that yields the elements of arr in sorted order\n\nExample:\n    >>> list(kheapsort([3, 2, 1, 5, 4], 2))\n    [1, 2, 3, 4, 5]\n    >>> list(kheapsort([5, 4, 3, 2, 1], 4))\n    [1, 2, 3, 4, 5]\n    >>> list(kheapsort([1, 2, 3, 4, 5], 0))\n    [1, 2, 3, 4, 5]",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "kheapsort",
+      "test_sha256": "7751ea3a7611406695c84ed254eddc2afdc17eb3e5962bb9a494b3a307953d7a",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.32279404206201434
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_knapsack.py",
+      "buggy_path": "python_programs/knapsack.py",
+      "buggy_sha256": "ce8ab048641f73e89cf0f196237a0c13d1e78025f6c44f4e92e4fd834f10123b",
+      "corrected_path": "correct_python_programs/knapsack.py",
+      "corrected_sha256": "eb77641ea54529f03ca727bf38b3ab6006ffc17d634540c5e831f9f381aef8b4",
+      "function_name": "knapsack",
+      "specification": "Knapsack\nknapsack\n\nYou have a knapsack that can hold a maximum weight. You are given a selection of items, each with a weight and a value. You may\nchoose to take or leave each item, but you must choose items whose total weight does not exceed the capacity of your knapsack.\n\nInput:\n    capacity: Max weight the knapsack can hold, an int\n    items: The items to choose from, a list of (weight, value) pairs\n\nOutput:\n    The maximum total value of any combination of items that the knapsack can hold\n\nExample:\n    >>> knapsack(100, [(60, 10), (50, 8), (20, 4), (20, 4), (8, 3), (3, 2)])\n    19",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "knapsack",
+      "test_sha256": "d29882496c29567a279e61f5f2be28cf074897e774267d629a99a7f221e40ff7",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.31866654055193067
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_kth.py",
+      "buggy_path": "python_programs/kth.py",
+      "buggy_sha256": "505b7d8079de35173a8371dc40e6064d12f597441e1e7c49b782ed3892c37e7b",
+      "corrected_path": "correct_python_programs/kth.py",
+      "corrected_sha256": "1a744253b219bf9fee54fbe5f612ac3c6d186cd38f442b57c41736d102524252",
+      "function_name": "kth",
+      "specification": "QuickSelect\n\nThis is an efficient equivalent to sorted(arr)[k].\n\nInput:\n    arr: A list of ints\n    k: An int\n\nPrecondition:\n    0 <= k < len(arr)\n\nOutput:\n    The kth-lowest element of arr (0-based)",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "kth",
+      "test_sha256": "89c57596f6deaf8564c0bf076f41c3a293af694ba45c0c8b764a7913fe492e70",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3066632919944823
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_lcs_length.py",
+      "buggy_path": "python_programs/lcs_length.py",
+      "buggy_sha256": "ab35b03aa24601348e41e39b70514c9837d5d029009862c0b1d9c90e09b9f532",
+      "corrected_path": "correct_python_programs/lcs_length.py",
+      "corrected_sha256": "c0c66a9a499e75814743654a7a5403dc9d826ebdd0a151859047f66ddfa0fc27",
+      "function_name": "lcs_length",
+      "specification": "Longest Common Substring\nlongest-common-substring\n\nInput:\n    s: a string\n    t: a string\n\nOutput:\n    Length of the longest substring common to s and t\n\nExample:\n    >>> lcs_length('witch', 'sandwich')\n    2\n    >>> lcs_length('meow', 'homeowner')\n    4",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "lcs_length",
+      "test_sha256": "8e5fa445c5eed173b8978a0ed0773fef8b322e17e8a5813e28d9b83970b6b2b2",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.29612062498927116
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_levenshtein.py",
+      "buggy_path": "python_programs/levenshtein.py",
+      "buggy_sha256": "55f92da7c06a1eb1e398b557d18dee92d550a0ccfc72e65007729a83eda36266",
+      "corrected_path": "correct_python_programs/levenshtein.py",
+      "corrected_sha256": "9c44bb70893dbce0af02c54f97dc56cd859cc8dbc08e2985b581d79590abe837",
+      "function_name": "levenshtein",
+      "specification": "Levenshtein Distance\n\n\nCalculates the Levenshtein distance between two strings.  The Levenshtein distance is defined as the minimum amount of single-character edits (either removing a character, adding a character, or changing a character) necessary to transform a source string into a target string.\n\nInput:\n    source: The string you begin with.\n    target: The string to transform into.\n\nOutput:\n    The Levenshtein distance between the source and target.\n\nExample:\n    electron can be transformed into neutron by removing the e, turning the l into n, and turning the c into u.\n    >>> levenshtein(electron, neutron)\n    3",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "levenshtein",
+      "test_sha256": "c12e8f8cb13577e526ae9cc0e6d7187a2e9c05af91de25c9a73bd671682a979b",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 3.132771666161716
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_lis.py",
+      "buggy_path": "python_programs/lis.py",
+      "buggy_sha256": "fe9e751f62674299be95f5026c30c778ec331eb449caaa9a13f6b2908e44a016",
+      "corrected_path": "correct_python_programs/lis.py",
+      "corrected_sha256": "f2f14efdb6b419591d565882734ce05c40cdd3b203b45b5727d2838338063a61",
+      "function_name": "lis",
+      "specification": "Longest Increasing Subsequence\nlongest-increasing-subsequence\n\n\nInput:\n    arr: A sequence of ints\n\nPrecondition:\n    The ints in arr are unique\n\nOutput:\n    The length of the longest monotonically increasing subsequence of arr\n\nExample:\n    >>> lis([4, 1, 5, 3, 7, 6, 2])\n    3",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "lis",
+      "test_sha256": "69763e61b7426521ca6adb5072d2a10527061838534765ab367ea6508bea6ca9",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.2837777496315539
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_longest_common_subsequence.py",
+      "buggy_path": "python_programs/longest_common_subsequence.py",
+      "buggy_sha256": "93215319e44f895561f14567dd6098e2b8fc04497d4d71f5c21c9267fc2a02da",
+      "corrected_path": "correct_python_programs/longest_common_subsequence.py",
+      "corrected_sha256": "e59ea6754bc515a15e00d233ab082b6aa9ff7619656007082e9e439051588f6f",
+      "function_name": "longest_common_subsequence",
+      "specification": "Longest Common Subsequence\n\n\nCalculates the longest subsequence common to the two input strings. (A subsequence is any sequence of letters in the same order\nthey appear in the string, possibly skipping letters in between.)\n\nInput:\n    a: The first string to consider.\n    b: The second string to consider.\n\nOutput:\n    The longest string which is a subsequence of both strings. (If multiple subsequences of equal length exist, either is OK.)\n\nExample:\n    >>> longest_common_subsequence('headache', 'pentadactyl')\n    'eadac'",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "longest_common_subsequence",
+      "test_sha256": "68776892aaab10564899a4193035455f955eec78df9f11c764cf9920aff95dc8",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.6523512499406934
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_max_sublist_sum.py",
+      "buggy_path": "python_programs/max_sublist_sum.py",
+      "buggy_sha256": "aab26d9f3984f177adcff110fe72de97e54c5f85ad476c38e49c949a873d85b5",
+      "corrected_path": "correct_python_programs/max_sublist_sum.py",
+      "corrected_sha256": "2f2b119d49fbbe641707020b6e7cbb637affeffe9ae3ca653cccd5a3bee8d798",
+      "function_name": "max_sublist_sum",
+      "specification": "Max Sublist Sum\nmax-sublist-sum\n\nEfficient equivalent to max(sum(arr[i:j]) for 0 <= i <= j <= len(arr))\n\nAlgorithm source: WordAligned.org by Thomas Guest\n\n\nInput:\n    arr: A list of ints\n\nOutput:\n    The maximum sublist sum\n\nExample:\n    >>> max_sublist_sum([4, -5, 2, 1, -1, 3])\n    5",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "max_sublist_sum",
+      "test_sha256": "a93255549d80e5ae3ac046905c538d8168b02a833ba296188088b93cf2338525",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.29777099983766675
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_mergesort.py",
+      "buggy_path": "python_programs/mergesort.py",
+      "buggy_sha256": "9e1911f1da8b7535c52d19f73d32238e72066b859a853c09cbd2644214f79d61",
+      "corrected_path": "correct_python_programs/mergesort.py",
+      "corrected_sha256": "f4b64e3c49b0a050fa99002be491615708eb532be0b137bbc928af683f4da3f7",
+      "function_name": "mergesort",
+      "specification": "Merge Sort\n\n\nInput:\n    arr: A list of ints\n\nOutput:\n    The elements of arr in sorted order",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "mergesort",
+      "test_sha256": "0955518178cd1b1402159311552f710ffec69b161e95397e76eed46e3d97d8bf",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.7591652916744351
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_minimum_spanning_tree.py",
+      "buggy_path": "python_programs/minimum_spanning_tree.py",
+      "buggy_sha256": "116d2b6f60ab516973d6a254e4f0dfd31e9c5e2966eaf9158c336d62dd2da5fc",
+      "corrected_path": "correct_python_programs/minimum_spanning_tree.py",
+      "corrected_sha256": "f2aaf12e9c472a19e6ce0ad42e09f48b71375c369488ad9cd686fbb2cd1dc0a9",
+      "function_name": "minimum_spanning_tree",
+      "specification": "Minimum Spanning Tree\n\n\nKruskal's algorithm implementation.\n\nInput:\n    weight_by_edge: A dict of the form {(u, v): weight} for every undirected graph edge {u, v}\n\nPrecondition:\n    The input graph is connected\n\nOutput:\n    A set of edges that connects all the vertices of the input graph and has the least possible total weight.\n\nExample:\n    >>> minimum_spanning_tree({\n    ...     (1, 2): 10,\n    ...     (2, 3): 15,\n    ...     (3, 4): 10,\n    ...     (1, 4): 10\n    ... })\n    {(1, 2), (3, 4), (1, 4)}",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "minimum_spanning_tree",
+      "test_sha256": "45b23edf3513e1f1a6e7ecf5f17eb85d1a32845d70869c7190b16b10cd61d811",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.293308624997735
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_next_palindrome.py",
+      "buggy_path": "python_programs/next_palindrome.py",
+      "buggy_sha256": "e383f403abe2f85fff232871f691b560d5aadd6cccbfbbf205d25099abe734ce",
+      "corrected_path": "correct_python_programs/next_palindrome.py",
+      "corrected_sha256": "6b5b1d10c30ff9277d5a8a881cc0daa19a5c0e6bbca42c3e432f87bd634224b6",
+      "function_name": "next_palindrome",
+      "specification": "Finds the next palindromic integer when given the current integer\nIntegers are stored as arrays of base 10 digits from most significant to least significant\n\nInput:\n    digit_list: An array representing the current palindrome\n\nOutput:\n    An array which represents the next palindrome\n\nPreconditions:\n    The initial input array represents a palindrome\n\nExample\n    >>> next_palindrome([1,4,9,4,1])\n    [1,5,0,5,1]",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "next_palindrome",
+      "test_sha256": "276dfb1e01b412528965d670f3e6f632f8a4f0f6a02316417511b94ae24139b3",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.30390487518161535
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_next_permutation.py",
+      "buggy_path": "python_programs/next_permutation.py",
+      "buggy_sha256": "14ffc36c80bf3bba8db91b7e0fa6be14a8011130ddeaccf33ed62638eac1b25b",
+      "corrected_path": "correct_python_programs/next_permutation.py",
+      "corrected_sha256": "93bbb04ed299c44c202ab2eca2aa68318b5ee94fdcb6ce5a3977f24c7ed67957",
+      "function_name": "next_permutation",
+      "specification": "Next Permutation\nnext-perm\n\n\nInput:\n    perm: A list of unique ints\n\nPrecondition:\n    perm is not sorted in reverse order\n\nOutput:\n    The lexicographically next permutation of the elements of perm\n\nExample:\n    >>> next_permutation([3, 2, 4, 1])\n    [3, 4, 1, 2]",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "next_permutation",
+      "test_sha256": "0103d415e3c74908489ebfd55a8778542b8ff3ad9d17cf725c9e4aa789438dae",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.30360512528568506
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_pascal.py",
+      "buggy_path": "python_programs/pascal.py",
+      "buggy_sha256": "4445ef075a5f987d005bba5587c58f4697a90675be09171af2ca4009f64824a1",
+      "corrected_path": "correct_python_programs/pascal.py",
+      "corrected_sha256": "96b7da947feab99eb7e273c6d1d0e7f1692c04b3f0d9654a1a4253ce57dfcaa8",
+      "function_name": "pascal",
+      "specification": "Pascal's Triangle\npascal\n\n\n\nInput:\n    n: The number of rows to return\n\nPrecondition:\n    n >= 1\n\nOutput:\n    The first n rows of Pascal's triangle as a list of n lists\n\nExample:\n    >>> pascal(5)\n    [[1], [1, 1], [1, 2, 1], [1, 3, 3, 1], [1, 4, 6, 4, 1]]",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "pascal",
+      "test_sha256": "5f671a8e6b49f24c0d927be9f1d6b1e1ef6a33e04a5bab174278098dc7f7d15d",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.2870108326897025
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_possible_change.py",
+      "buggy_path": "python_programs/possible_change.py",
+      "buggy_sha256": "e21854dbb1a8f299bab639e71797a14989ab6bd6b700665a2056c48a70154917",
+      "corrected_path": "correct_python_programs/possible_change.py",
+      "corrected_sha256": "195f5cdc05e838b4c14553090b95e297c75401a6ce778b2738e7e9f47ec18cd0",
+      "function_name": "possible_change",
+      "specification": "Making Change\nchange\n\n\nInput:\n    coins: A list of positive ints representing coin denominations\n    total: An int value to make change for\n\nOutput:\n    The number of distinct ways to make change adding up to total using only coins of the given values.\n    For example, there are exactly four distinct ways to make change for the value 11 using coins [1, 5, 10, 25]:\n        1. {1: 11, 5: 0, 10: 0, 25: 0}\n        2. {1: 6, 5: 1, 10: 0, 25: 0}\n        3. {1: 1, 5: 2, 10: 0, 25: 0}\n        4. {1: 1, 5: 0, 10: 1, 25: 0}\n\nExample:\n    >>> possible_change([1, 5, 10, 25], 11)\n    4",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "possible_change",
+      "test_sha256": "655305d59309352913a710d9bdde631191c83c80a76e78df36d58c7c5c0a964b",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3732221252284944
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_powerset.py",
+      "buggy_path": "python_programs/powerset.py",
+      "buggy_sha256": "3e3deb045ed61fbe82725cd7e7b0fb4d00f411f87f0f91358109ec0204c61ae9",
+      "corrected_path": "correct_python_programs/powerset.py",
+      "corrected_sha256": "b53f71a04fec20cbd20c5f0edd64ec1c49796b693677d46b3e7e02b5e3aaf46e",
+      "function_name": "powerset",
+      "specification": "Power Set\n\nInput:\n    arr: A list\n\nPrecondition:\n    arr has no duplicate elements\n\nOutput:\n    A list of lists, each representing a different subset of arr. The empty set is always a subset of arr, and arr is always a subset of arr.\n\nExample:\n    >>> powerset(['a', 'b', 'c'])\n    [[], ['c'], ['b'], ['b', 'c'], ['a'], ['a', 'c'], ['a', 'b'], ['a', 'b', 'c']]",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "powerset",
+      "test_sha256": "9b0b816ba26a0a14fc8387946a2c1f08a85cb7c4e5d0c52c29e9fd640ae89d4e",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.2926686662249267
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_quicksort.py",
+      "buggy_path": "python_programs/quicksort.py",
+      "buggy_sha256": "4bc023d77dcdaeaaf5b284a03eecf0f73765ff216efecadd1d5ed78382ac89a3",
+      "corrected_path": "correct_python_programs/quicksort.py",
+      "corrected_sha256": "2b9aa475d442ab534de2f1a5912de4ae3049282db3093f17f2bd88b6b356ba54",
+      "function_name": "quicksort",
+      "specification": "QuickSort\n\n\nInput:\n    arr: A list of ints\n\nOutput:\n    The elements of arr in sorted order",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "quicksort",
+      "test_sha256": "256fd90b33d35a904b66332d23ce896d64f574c28faf1db24ac2d5de4d1cc2a3",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.30160729214549065
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_reverse_linked_list.py",
+      "buggy_path": "python_programs/reverse_linked_list.py",
+      "buggy_sha256": "472b29daff20c0a6ec316b841a7aeca577eef6aad81c65bb44d63ef121cfbab0",
+      "corrected_path": "correct_python_programs/reverse_linked_list.py",
+      "corrected_sha256": "3d157b792c196db5b65b9316277c4011ac90981df397c3434b22e252f518648d",
+      "function_name": "reverse_linked_list",
+      "specification": "Reverse Linked List\n\nReverses a linked list and returns the new head.\n\nInput:\n    node: The head of a singly-linked list\n\nPrecondition:\n    The input is acyclic\n\nSide effect:\n    Mutates the list nodes' successor pointers\n\nOutput:\n    The head of the reversed linked list",
+      "support_paths": [
+        "python_programs/node.py"
+      ],
+      "support_sha256": {
+        "python_programs/node.py": "ab9ec47e6e9b10911d86861a43b4c8426f4ec3ff188e4d10ef26d85644eee939"
+      },
+      "task_id": "reverse_linked_list",
+      "test_sha256": "3c841e2b0bcbf7f86003e41425ea29eeb1e39fd43b3578a01eb610845ce95247",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.30874920822679996
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_rpn_eval.py",
+      "buggy_path": "python_programs/rpn_eval.py",
+      "buggy_sha256": "4a473b1beaa9eb8155fcb079917e390d0584d8ebdfc6d6d8c88069609854194a",
+      "corrected_path": "correct_python_programs/rpn_eval.py",
+      "corrected_sha256": "a5f9ec92795e5703653039bfb6b08e8a1298c18ea89a842d3c67e7bc67a2030e",
+      "function_name": "rpn_eval",
+      "specification": "Reverse Polish Notation\n\nFour-function calculator with input given in Reverse Polish Notation (RPN).\n\nInput:\n    A list of values and operators encoded as floats and strings\n\nPrecondition:\n    all(\n        isinstance(token, float) or token in ('+', '-', '*', '/') for token in tokens\n    )\n\nExample:\n    >>> rpn_eval([3.0, 5.0, '+', 2.0, '/'])\n    4.0",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "rpn_eval",
+      "test_sha256": "5a605345d5d036f47b7eba0ae87c0abd854b4d88610bbb3e44b9f60744cd2e08",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3854644582606852
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_shortest_path_length.py",
+      "buggy_path": "python_programs/shortest_path_length.py",
+      "buggy_sha256": "7dfc112f10e97ef4023f0d0eacec6c4659d1775fb9125826c4379e78c41dc46f",
+      "corrected_path": "correct_python_programs/shortest_path_length.py",
+      "corrected_sha256": "4b1716a8665e9e7b152eb9557768648ea7526ffc9f722aa7522f7fe7a76e98ff",
+      "function_name": "shortest_path_length",
+      "specification": "Shortest Path\n\ndijkstra\n\nImplements Dijkstra's algorithm for finding a shortest path between two nodes in a directed graph.\n\nInput:\n   length_by_edge: A dict with every directed graph edge's length keyed by its corresponding ordered pair of nodes\n   startnode: A node\n   goalnode: A node\n\nPrecondition:\n    all(length > 0 for length in length_by_edge.values())\n\nOutput:\n    The length of the shortest path from startnode to goalnode in the input graph",
+      "support_paths": [
+        "python_programs/node.py"
+      ],
+      "support_sha256": {
+        "python_programs/node.py": "ab9ec47e6e9b10911d86861a43b4c8426f4ec3ff188e4d10ef26d85644eee939"
+      },
+      "task_id": "shortest_path_length",
+      "test_sha256": "4e8fef27efa2f18103a72698f93dd787525e5a3b1a28550cbdb94e57ba9b142e",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3132965830154717
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_shortest_path_lengths.py",
+      "buggy_path": "python_programs/shortest_path_lengths.py",
+      "buggy_sha256": "bf989a11e41f482987d45a295c07b6c7659d6808b8628335fd6ba4599969796c",
+      "corrected_path": "correct_python_programs/shortest_path_lengths.py",
+      "corrected_sha256": "5ce0af6a7a13a5023804a984c2f765025e71d137413980e2b597528ee8e0ed70",
+      "function_name": "shortest_path_lengths",
+      "specification": "All Shortest Paths\nfloyd-warshall\n\nFloyd-Warshall algorithm implementation.\n\nCalculates the length of the shortest path connecting every ordered pair of nodes in a directed graph.\n\n\n\nInput:\n    n: The number of nodes in the graph. The nodes are assumed to have ids 0..n-1\n    length_by_edge: A dict containing edge length keyed by an ordered pair of node ids\n\nPrecondition:\n    There are no negative-length cycles in the input graph\n\nOutput:\n    A dict containing shortest path length keyed by an ordered pair of node ids",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "shortest_path_lengths",
+      "test_sha256": "739c06b7341b481b57e72a8b81b4561d47f79e3c8030ddcbf6664850c6f86fa8",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3264843332581222
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_shortest_paths.py",
+      "buggy_path": "python_programs/shortest_paths.py",
+      "buggy_sha256": "e99679a54634bc940a78c1f211e6126f5119a7654a089d1f56f264a1deaa0ce2",
+      "corrected_path": "correct_python_programs/shortest_paths.py",
+      "corrected_sha256": "5adad4888cab319fadc4a8a8c62fddb570648bc4906452bbc1939070cd92b426",
+      "function_name": "shortest_paths",
+      "specification": "Minimum-Weight Paths\nbellman-ford\n\nBellman-Ford algorithm implementation\n\nGiven a directed graph that may contain negative edges (as long as there are no negative-weight cycles), efficiently calculates the minimum path weights from a source node to every other node in the graph.\n\nInput:\n    source: A node id\n    weight_by_edge: A dict containing edge weights keyed by an ordered pair of node ids\n\nPrecondition:\n    The input graph contains no negative-weight cycles\n\nOutput:\n   A dict mapping each node id to the minimum weight of a path from the source node to that node\n\nExample:\n    >>> shortest_paths('A', {\n        ('A', 'B'): 3,\n        ('A', 'C'): 3,\n        ('A', 'F'): 5,\n        ('C', 'B'): -2,\n        ('C', 'D'): 7,\n        ('C', 'E'): 4,\n        ('D', 'E'): -5,\n        ('E', 'F'): -1\n    })\n    {'A': 0, 'C': 3, 'B': 1, 'E': 5, 'D': 10, 'F': 4}",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "shortest_paths",
+      "test_sha256": "8ee521556000dc6bcf4ae71c6db0f91c387f96e055557ec1accdde824928b4f8",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3182438751682639
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_shunting_yard.py",
+      "buggy_path": "python_programs/shunting_yard.py",
+      "buggy_sha256": "b010f04bbfc6158888d97498cc8e0adb323b9f8285fbf5b908c7d4c8c48cfb68",
+      "corrected_path": "correct_python_programs/shunting_yard.py",
+      "corrected_sha256": "f24efd158ead068cf2d476eaec3fdd5f58ef19578ee6a7861f7fcdff7d924645",
+      "function_name": "shunting_yard",
+      "specification": "Infix to RPN Conversion\nshunting-yard\n\n\nUses Dijkstra's shunting-yard algorithm to transform infix notation into equivalent Reverse Polish Notation.\n\nInput:\n    tokens: A list of tokens in infix notation\n\nPrecondition:\n    all(isinstance(token, int) or token in '+-*/' for token in tokens)\n\nOutput:\n    The input tokens reordered into Reverse Polish Notation\n\nExamples:\n    >>> shunting_yard([10, '-', 5, '-', 2])\n    [10, 5, '-', 2, '-']\n    >>> shunting_yard([34, '-', 12, '/', 5])\n    [34, 12, 5, '/' ,'-']\n    >>> shunting_yard([4, '+', 9, '*', 9, '-', 10, '+', 13])\n    [4, 9, 9, '*', '+', 10, '-', 13, '+']",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "shunting_yard",
+      "test_sha256": "6573899a42a8fa12a7b868b863abad256fda5bddc1c07f147c9818fbf3c6cef1",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.36654312489554286
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_sieve.py",
+      "buggy_path": "python_programs/sieve.py",
+      "buggy_sha256": "577f762267c71617107ca3ec8d509012a7d6b692fb94432f943cd5b694ad5ffc",
+      "corrected_path": "correct_python_programs/sieve.py",
+      "corrected_sha256": "624b6480828391cd5316f7418acd9d2654fafa04b3821d07e6c99f062857da44",
+      "function_name": "sieve",
+      "specification": "Sieve of Eratosthenes\nprime-sieve\n\nInput:\n    max: A positive int representing an upper bound.\n\nOutput:\n    A list containing all primes up to and including max",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "sieve",
+      "test_sha256": "dadbd41505be6c7dd579960ce8b4ba1d26e7371f348df38c1c8eae0a286acebd",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3786743339151144
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_sqrt.py",
+      "buggy_path": "python_programs/sqrt.py",
+      "buggy_sha256": "e3623a160e6ada452b36ce0bd2370fc031943e2c1ae93aae5f0c82865e083ebf",
+      "corrected_path": "correct_python_programs/sqrt.py",
+      "corrected_sha256": "8abad14937a9cd1cfe0e1c7f20f92861a0a86c6305e473f184ae813b6120375e",
+      "function_name": "sqrt",
+      "specification": "Square Root\n\nNewton-Raphson method implementation.\n\n\nInput:\n    x: A float\n    epsilon: A float\n\nPrecondition:\n    x >= 1 and epsilon > 0\n\nOutput:\n    A float in the interval [sqrt(x) - epsilon, sqrt(x) + epsilon]\n\nExample:\n    >>> sqrt(2, 0.01)\n    1.4166666666666665",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "sqrt",
+      "test_sha256": "a8374bfa1ef4d2900e0c12d83c29bf22d34c3b0495a70262bdede53e77e90631",
+      "validation": {
+        "buggy_outcome": "timeout",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 12.181563749909401
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_subsequences.py",
+      "buggy_path": "python_programs/subsequences.py",
+      "buggy_sha256": "0566273a521b768c0f9d8ba33d95bc7a10447b654327ad0d3460500245bef7c3",
+      "corrected_path": "correct_python_programs/subsequences.py",
+      "corrected_sha256": "cc04b2d74db77bdd93af52c8a0b7ab2c7eb9adc83719ebe739bd74b71d46a185",
+      "function_name": "subsequences",
+      "specification": "Subsequences\n\n\nInput:\n    a: An int\n    b: An int\n    k: A positive int\n\nOutput:\n    A list of all length-k ascending sequences of ints in range(a, b)\n\nExample:\n    >>> subsequences(a=1, b=5, k=3)\n    [[1, 2, 3], [1, 2, 4], [1, 3, 4], [2, 3, 4]]",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "subsequences",
+      "test_sha256": "1c3c5c6afe504d4dbfdd5710e52431fd258f45619a172cb6bc1111b2361c3b3d",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.3568025417625904
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_to_base.py",
+      "buggy_path": "python_programs/to_base.py",
+      "buggy_sha256": "e6f2d42474e4e641f08d2e6d5c0e8c8bf8a540e79aaaf1ab903031c163193744",
+      "corrected_path": "correct_python_programs/to_base.py",
+      "corrected_sha256": "bebdb1310d6db38977227a0a4c25a8e3861cd67faee92ab66bb7cbd314d92bc0",
+      "function_name": "to_base",
+      "specification": "Integer Base Conversion\nbase-conversion\n\n\nInput:\n    num: A base-10 integer to convert.\n    b: The target base to convert it to.\n\nPrecondition:\n    num > 0, 2 <= b <= 36.\n\nOutput:\n    A string representing the value of num in base b.\n\nExample:\n    >>> to_base(31, 16)\n    '1F'",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "to_base",
+      "test_sha256": "9c0c9c0c7242ce3cfcfb170be7770c7bfdcc5421fef1bfd4a10e9f63afa17ef8",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.2938973749987781
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_topological_ordering.py",
+      "buggy_path": "python_programs/topological_ordering.py",
+      "buggy_sha256": "0c3ab86d546e40db10a649077520978f0674c54069c63fceaa3cc4c94d271345",
+      "corrected_path": "correct_python_programs/topological_ordering.py",
+      "corrected_sha256": "2810a67f52b693609fbad18a4784b99b1b76e23c9ef9a7e0ed021feb64073d77",
+      "function_name": "topological_ordering",
+      "specification": "Topological Sort\n\nInput:\n    nodes: A list of directed graph nodes\n\nPrecondition:\n    The input graph is acyclic\n\nOutput:\n    An OrderedSet containing the elements of nodes in an order that puts each node before all the nodes it has edges to",
+      "support_paths": [
+        "python_programs/node.py"
+      ],
+      "support_sha256": {
+        "python_programs/node.py": "ab9ec47e6e9b10911d86861a43b4c8426f4ec3ff188e4d10ef26d85644eee939"
+      },
+      "task_id": "topological_ordering",
+      "test_sha256": "157acae6fcacf3dba45b2ded31818609d034e190d721ac6a060a4adc013a98eb",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.28455974999815226
+      }
+    },
+    {
+      "benchmark_test_path": "python_testcases/test_wrap.py",
+      "buggy_path": "python_programs/wrap.py",
+      "buggy_sha256": "eb76433536ae58fa2955fbe053a8f9e45e7deb7d3894048acb7cdab13f1f5282",
+      "corrected_path": "correct_python_programs/wrap.py",
+      "corrected_sha256": "19dba14cdf9fe3380abf4dd3b2d5726f38bbd4af39e0f19e725f9f3bdd236bc6",
+      "function_name": "wrap",
+      "specification": "Wrap Text\n\nGiven a long string and a column width, break the string on spaces into a list of lines such that each line is no longer than the column width.\n\nInput:\n    text: The starting text.\n    cols: The target column width, i.e. the maximum length of any single line after wrapping.\n\nPrecondition:\n    cols > 0.\n\nOutput:\n    An ordered list of strings, each no longer than the column width, such that the concatenation of the strings returns the original text,\nand such that no word in the original text is broken into two parts unless necessary.  The original amount of spaces are preserved (e.g. spaces\nat the start or end of each line aren't trimmed.),Wrapping Text",
+      "support_paths": [],
+      "support_sha256": {},
+      "task_id": "wrap",
+      "test_sha256": "c23a0d457eeec036cedb3296a935231d0d92a5e6334d93172fc8dd79f9abe5e9",
+      "validation": {
+        "buggy_outcome": "failed",
+        "corrected_outcome": "passed",
+        "difference_demonstrated": true,
+        "duration_seconds": 0.2949426658451557
+      }
+    }
+  ]
+}

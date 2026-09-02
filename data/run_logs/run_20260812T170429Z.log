@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/wasimhoque/Documents/projects/project alpha/.venv/bin/agentqa-lite", line 5, in <module>
+    from agentqa_lite.cli import app
+ModuleNotFoundError: No module named 'agentqa_lite'

@@ -1,0 +1,33 @@
+{
+  "abandoned_call_events": 5,
+  "budget_usd": 15.0,
+  "budget_used_percent": 13.117010000000004,
+  "cached_input_tokens": 0,
+  "call_status_counts": {
+    "error": 1,
+    "succeeded": 604
+  },
+  "condition_cost_source": "runs_jsonl_descriptive",
+  "cost_by_condition_usd": {
+    "agentqa_lite": 0.7672125,
+    "self_refine": 0.7755764999999999,
+    "single_pass": 0.38814525
+  },
+  "global_ledger_cost_usd": 1.9675515000000006,
+  "input_tokens": 746548,
+  "output_tokens": 312809,
+  "over_budget": false,
+  "project_ledger_call_events": 605,
+  "project_ledger_cost_usd": 1.9675515000000006,
+  "protocol_restart_count": 1,
+  "recorded_calls": 605,
+  "remaining_usd": 13.0324485,
+  "retry_call_events": 0,
+  "run_id": "94761f755ffd37e9bfde",
+  "selected_run_cost_usd": 1.9675515000000006,
+  "source": "calls_jsonl",
+  "suite_records": 360,
+  "total_call_latency_seconds": 2836.053169458173,
+  "total_cost_usd": 1.9675515000000006,
+  "total_tokens": 1059357
+}
