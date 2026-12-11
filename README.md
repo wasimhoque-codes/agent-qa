@@ -1,8 +1,3 @@
-# AgentQA
-
-In the dissertation this system is referred to as AgentQA; the implementation retains the historical identifier `agentqa_lite`, which is hash-frozen.
-
-
 ## Install
 
 Prerequisites are Python 3.11.14, Git, and Docker with a running daemon.
